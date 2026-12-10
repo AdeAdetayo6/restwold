@@ -1,0 +1,811 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Restwold//Rooms//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rooms (London networking)
+X-WR-CALDESC:Landlords\, architects\, Black business\, wealth and builder 
+ events in London. Check each listing before going.
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/London
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0000
+TZOFFSETTO:+0100
+TZNAME:BST
+DTSTART:19700329T010000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0000
+TZNAME:GMT
+DTSTART:19701025T020000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:65d0ea351334820a8feb@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Built env · NLA webinar: ethical decision-making (CPD)
+DTSTART;TZID=Europe/London:20261211T100000
+DTEND;TZID=Europe/London:20261211T113000
+TRANSP:TRANSPARENT
+LOCATION:Online
+DESCRIPTION:Built env\nOrganiser: New London Architecture\nPrice: Free\nCh
+ eck the listing before going: https://nla.london/events/when-priorities-c
+ ollide-an-interactive-workshop-on-ethical-decision-making
+URL:https://nla.london/events/when-priorities-collide-an-interactive-works
+ hop-on-ethical-decision-making
+CATEGORIES:Built env
+END:VEVENT
+BEGIN:VEVENT
+UID:ca15e6fcd2b21c5349ed@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Architects · NLA London Model Talk
+DTSTART;TZID=Europe/London:20261211T123000
+DTEND;TZID=Europe/London:20261211T130000
+TRANSP:TRANSPARENT
+LOCATION:The London Centre\, 3 Aldermanbury\, London EC2V 7HH
+DESCRIPTION:Architects\nOrganiser: New London Architecture\nPrice: Free\nC
+ heck the listing before going: https://nla.london/events/the-london-model
+ -talk-4
+URL:https://nla.london/events/the-london-model-talk-4
+CATEGORIES:Architects
+END:VEVENT
+BEGIN:VEVENT
+UID:d8ddfa60e79748b1cd54@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Architects · NLA London Model Talk
+DTSTART;TZID=Europe/London:20261212T123000
+DTEND;TZID=Europe/London:20261212T130000
+TRANSP:TRANSPARENT
+LOCATION:The London Centre\, 3 Aldermanbury\, London EC2V 7HH
+DESCRIPTION:Architects\nOrganiser: New London Architecture\nPrice: Free\nC
+ heck the listing before going: https://nla.london/events/the-london-model
+ -talk-4
+URL:https://nla.london/events/the-london-model-talk-4
+CATEGORIES:Architects
+END:VEVENT
+BEGIN:VEVENT
+UID:2183c68f3aee4dc58ad5@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Property · London Built Environment Xmas networking
+DTSTART;TZID=Europe/London:20261214T180000
+DTEND;TZID=Europe/London:20261214T203000
+TRANSP:TRANSPARENT
+LOCATION:The Burlington Arms\, 21 Old Burlington St\, London W1S 2JL
+DESCRIPTION:Property\nOrganiser: London Built Environment\nPrice: £43.99\
+ nEnd time assumed.\nCheck the listing before going: https://www.eventbrit
+ e.co.uk/e/london-built-environment-xmas-property-networking-at-the-burlin
+ gton-arms-tickets-1998954239942
+URL:https://www.eventbrite.co.uk/e/london-built-environment-xmas-property-
+ networking-at-the-burlington-arms-tickets-1998954239942
+CATEGORIES:Property
+END:VEVENT
+BEGIN:VEVENT
+UID:f16016ce6a2b4958458f@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Black business · WABA Christmas Business Reception
+DTSTART;TZID=Europe/London:20261215T180000
+DTEND;TZID=Europe/London:20261215T203000
+TRANSP:TRANSPARENT
+LOCATION:Zimbabwe House\, 429 The Strand\, London WC2R 0JT
+DESCRIPTION:Black business\nOrganiser: Westminster Africa Business Associa
+ tion (via LCCI)\nPrice: £24 + VAT\nAfrican business community\, investor
+ s\, diplomats.\nCheck the listing before going: https://www.londonchamber
+ .co.uk/events/events/events-calendar/waba-christmas-business-reception/
+URL:https://www.londonchamber.co.uk/events/events/events-calendar/waba-chr
+ istmas-business-reception/
+CATEGORIES:Black business
+END:VEVENT
+BEGIN:VEVENT
+UID:429515f71fbb546a55e6@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Business · Free AI Masterclass: prepare for the year ahead
+DTSTART;TZID=Europe/London:20261217T100000
+DTEND;TZID=Europe/London:20261217T120000
+TRANSP:TRANSPARENT
+LOCATION:LCCI Boardroom\, 33 Queen Street\, London EC4R 1AP (or Zoom)
+DESCRIPTION:Business\nOrganiser: DesOConnor.ai via LCCI\nPrice: Free\nHybr
+ id. Academy dinner is the same evening.\nCheck the listing before going: 
+ https://www.londonchamber.co.uk/events/events/events-calendar/free-ai-mas
+ terclass-how-to-prepare-for-the-year-ahead/
+URL:https://www.londonchamber.co.uk/events/events/events-calendar/free-ai-
+ masterclass-how-to-prepare-for-the-year-ahead/
+CATEGORIES:Business
+END:VEVENT
+BEGIN:VEVENT
+UID:8772469a2c07942ebb61@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Architects · NLA London Model Talk
+DTSTART;TZID=Europe/London:20261218T123000
+DTEND;TZID=Europe/London:20261218T130000
+TRANSP:TRANSPARENT
+LOCATION:The London Centre\, 3 Aldermanbury\, London EC2V 7HH
+DESCRIPTION:Architects\nOrganiser: New London Architecture\nPrice: Free\nC
+ heck the listing before going: https://nla.london/events/the-london-model
+ -talk-4
+URL:https://nla.london/events/the-london-model-talk-4
+CATEGORIES:Architects
+END:VEVENT
+BEGIN:VEVENT
+UID:3be97e3d97ea731ae784@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Property · London Built Environment Christmas party\, St James's
+DTSTART;TZID=Europe/London:20261222T180000
+DTEND;TZID=Europe/London:20261222T203000
+TRANSP:TRANSPARENT
+LOCATION:Davy's at St James's\, Pall Mall\, London SW1Y
+DESCRIPTION:Property\nOrganiser: London Built Environment\nPrice: ~£44 (c
+ heck)\nFlagged by Grace's Networking Radar\, 9 Dec.\nCheck the listing be
+ fore going: https://www.eventbrite.co.uk/e/london-built-environments-dece
+ mber-property-sector-networking-in-st-james-tickets-2005038544260
+URL:https://www.eventbrite.co.uk/e/london-built-environments-december-prop
+ erty-sector-networking-in-st-james-tickets-2005038544260
+CATEGORIES:Property
+END:VEVENT
+BEGIN:VEVENT
+UID:778b5e10ea77871dca1d@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Architects · AA talk: The Architecture of Consequence
+DTSTART;TZID=Europe/London:20270105T183000
+DTEND;TZID=Europe/London:20270105T200000
+TRANSP:TRANSPARENT
+LOCATION:Architectural Association\, 36 Bedford Square\, London WC1B 3ES
+DESCRIPTION:Architects\nOrganiser: Architectural Association\nPrice: Check
+ \nFrom an aggregator listing\; confirm on aaschool.ac.uk.\nCheck the list
+ ing before going: https://allevents.in/london/riba
+URL:https://allevents.in/london/riba
+CATEGORIES:Architects
+END:VEVENT
+BEGIN:VEVENT
+UID:d3143e235fb09d9bc6d4@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Property · London Built Environment / PropTech at the Gherkin
+DTSTART;TZID=Europe/London:20270105T180000
+DTEND;TZID=Europe/London:20270105T203000
+TRANSP:TRANSPARENT
+LOCATION:The Sterling\, 30 St Mary Axe\, London EC3A 8BF
+DESCRIPTION:Property\nOrganiser: London Built Environment\nPrice: from £3
+ 3\nEnd time assumed.\nCheck the listing before going: https://www.eventbr
+ ite.co.uk/e/london-built-environment-january-property-sector-networking-a
+ t-the-gherkin-tickets-1999484439784
+URL:https://www.eventbrite.co.uk/e/london-built-environment-january-proper
+ ty-sector-networking-at-the-gherkin-tickets-1999484439784
+CATEGORIES:Property
+END:VEVENT
+BEGIN:VEVENT
+UID:0f656f6539a36247cf7f@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Business · LCCI Capital 500 economic survey launch
+DTSTART;TZID=Europe/London:20270105T150000
+DTEND;TZID=Europe/London:20270105T170000
+TRANSP:TRANSPARENT
+LOCATION:HSBC\, 8 Canada Square\, Canary Wharf\, London E14 5HQ
+DESCRIPTION:Business\nOrganiser: London Chamber of Commerce\nPrice: Free (
+ Community Network)\nRegister for the free LCCI Community Network first.\n
+ Check the listing before going: https://www.londonchamber.co.uk/events/ev
+ ents/events-calendar/lcci-quarterly-economic-survey-(capital-500)-report-
+ launch-jan/
+URL:https://www.londonchamber.co.uk/events/events/events-calendar/lcci-qua
+ rterly-economic-survey-(capital-500)-report-launch-jan/
+CATEGORIES:Business
+END:VEVENT
+BEGIN:VEVENT
+UID:5324743fdd7ffecaae65@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Landlords · pin Clapham meeting (time TBC)
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+LOCATION:Clapham\, London (venue on pin site)
+DESCRIPTION:Landlords\nOrganiser: pin (property investors network)\nPrice:
+  Check\nTime TBC.\nCheck the listing before going: https://pin.co.uk/
+URL:https://pin.co.uk/
+CATEGORIES:Landlords
+END:VEVENT
+BEGIN:VEVENT
+UID:f57aeee601095968f058@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Business · Business Junction New Year lunch\, Greenwich
+DTSTART;TZID=Europe/London:20270106T123000
+DTEND;TZID=Europe/London:20270106T143000
+TRANSP:TRANSPARENT
+LOCATION:The Sail Loft\, 11 Victoria Parade\, London SE10 9FR
+DESCRIPTION:Business\nOrganiser: Business Junction\nPrice: ~£35 + VAT gue
+ st\nCheck the listing before going: https://www.businessjunction.co.uk/ev
+ ents/new-year-networking-lunch-in-greenwich/
+URL:https://www.businessjunction.co.uk/events/new-year-networking-lunch-in
+ -greenwich/
+CATEGORIES:Business
+END:VEVENT
+BEGIN:VEVENT
+UID:5f9dfcc1d6c862db33e9@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Business · The London Network: founders\, tech\, investors
+DTSTART;TZID=Europe/London:20270106T180000
+DTEND;TZID=Europe/London:20270106T200000
+TRANSP:TRANSPARENT
+LOCATION:London (see listing)
+DESCRIPTION:Business\nOrganiser: The London Network\nPrice: Check\nCheck t
+ he listing before going: https://www.eventbrite.co.uk/e/the-london-networ
+ k-event-startup-founders-tech-entrepreneurs-investors-tickets-20015493108
+ 69
+URL:https://www.eventbrite.co.uk/e/the-london-network-event-startup-founde
+ rs-tech-entrepreneurs-investors-tickets-2001549310869
+CATEGORIES:Business
+END:VEVENT
+BEGIN:VEVENT
+UID:718d07eb6ca24295335c@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Architects · AA talk: Designing Technology (time TBC)
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+LOCATION:Architectural Association\, 36 Bedford Square\, London WC1B 3ES
+DESCRIPTION:Architects\nOrganiser: Architectural Association\nPrice: Check
+ \nTime TBC\; confirm on aaschool.ac.uk.\nCheck the listing before going: 
+ https://allevents.in/london/riba
+URL:https://allevents.in/london/riba
+CATEGORIES:Architects
+END:VEVENT
+BEGIN:VEVENT
+UID:894cee0e54aa18bb7f7a@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Landlords · Property Deal Network (PDN) Kensington
+DTSTART;TZID=Europe/London:20270107T190000
+DTEND;TZID=Europe/London:20270107T220000
+TRANSP:TRANSPARENT
+LOCATION:The Builders Arms\, 1 Kensington Court Place\, London W8 5BJ
+DESCRIPTION:Landlords\nOrganiser: Property Deal Network\nPrice: Check\nChe
+ ck the listing before going: https://fienta.com/property-deal-network-lon
+ don-kensington-pdn-property-investor-networking-event-205141
+URL:https://fienta.com/property-deal-network-london-kensington-pdn-propert
+ y-investor-networking-event-205141
+CATEGORIES:Landlords
+END:VEVENT
+BEGIN:VEVENT
+UID:11d9fd2e43e159a9a18b@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Architects · NLA London Model Talk
+DTSTART;TZID=Europe/London:20270108T123000
+DTEND;TZID=Europe/London:20270108T130000
+TRANSP:TRANSPARENT
+LOCATION:The London Centre\, 3 Aldermanbury\, London EC2V 7HH
+DESCRIPTION:Architects\nOrganiser: New London Architecture\nPrice: Free\nC
+ heck the listing before going: https://nla.london/events/the-london-model
+ -talk-5
+URL:https://nla.london/events/the-london-model-talk-5
+CATEGORIES:Architects
+END:VEVENT
+BEGIN:VEVENT
+UID:6712166ce50b9fb24f5e@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Black business · WABA New Year Business Reception
+DTSTART;TZID=Europe/London:20270111T180000
+DTEND;TZID=Europe/London:20270111T203000
+TRANSP:TRANSPARENT
+LOCATION:Carlton Club\, 69 St James's Street\, London SW1A 1PJ
+DESCRIPTION:Black business\nOrganiser: Westminster Africa Business Associa
+ tion (via LCCI)\nPrice: £30 + VAT\nDress code likely formal\; check.\nCh
+ eck the listing before going: https://www.londonchamber.co.uk/events/even
+ ts/events-calendar/new-year-business-networking-reception-2027/
+URL:https://www.londonchamber.co.uk/events/events/events-calendar/new-year
+ -business-networking-reception-2027/
+CATEGORIES:Black business
+END:VEVENT
+BEGIN:VEVENT
+UID:99035d83e35d6eafecbc@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Property · Women in Property London netwalk
+DTSTART;TZID=Europe/London:20270113T124500
+DTEND;TZID=Europe/London:20270113T140000
+TRANSP:TRANSPARENT
+LOCATION:London (meeting point on listing)
+DESCRIPTION:Property\nOrganiser: Women in Property (South East)\nPrice: £
+ 15 non-member\nMost WiP events welcome all genders\; check.\nCheck the li
+ sting before going: https://www.womeninproperty.org.uk/branches/south-eas
+ t/events/ye-feb-27/save-the-date-london-january-netwalk/
+URL:https://www.womeninproperty.org.uk/branches/south-east/events/ye-feb-2
+ 7/save-the-date-london-january-netwalk/
+CATEGORIES:Property
+END:VEVENT
+BEGIN:VEVENT
+UID:e748d74171f33bf29dec@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Architects · In Conversation with the RIBA President (time TBC)
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+TRANSP:TRANSPARENT
+LOCATION:RIBA\, 66 Portland Place\, London W1B 1AD (check)
+DESCRIPTION:Architects\nOrganiser: RIBA\nPrice: Check\nTime and venue TBC.
+ \nCheck the listing before going: https://www.riba.org/whats-on
+URL:https://www.riba.org/whats-on
+CATEGORIES:Architects
+END:VEVENT
+BEGIN:VEVENT
+UID:c2ad7873e5fe2109d0aa@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Architects · NLA London Model Talk
+DTSTART;TZID=Europe/London:20270115T123000
+DTEND;TZID=Europe/London:20270115T130000
+TRANSP:TRANSPARENT
+LOCATION:The London Centre\, 3 Aldermanbury\, London EC2V 7HH
+DESCRIPTION:Architects\nOrganiser: New London Architecture\nPrice: Free\nC
+ heck the listing before going: https://nla.london/events/the-london-model
+ -talk-5
+URL:https://nla.london/events/the-london-model-talk-5
+CATEGORIES:Architects
+END:VEVENT
+BEGIN:VEVENT
+UID:8a7e296dc6600baaab5b@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Architects · NLA London Model Talk
+DTSTART;TZID=Europe/London:20270116T123000
+DTEND;TZID=Europe/London:20270116T130000
+TRANSP:TRANSPARENT
+LOCATION:The London Centre\, 3 Aldermanbury\, London EC2V 7HH
+DESCRIPTION:Architects\nOrganiser: New London Architecture\nPrice: Free\nC
+ heck the listing before going: https://nla.london/events/the-london-model
+ -talk-5
+URL:https://nla.london/events/the-london-model-talk-5
+CATEGORIES:Architects
+END:VEVENT
+BEGIN:VEVENT
+UID:7e03963c24bb156b5d49@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Property · Property Nexus: London City networking
+DTSTART;TZID=Europe/London:20270119T183000
+DTEND;TZID=Europe/London:20270119T210000
+TRANSP:TRANSPARENT
+LOCATION:Be At One Monument\, 28 King William St\, London EC4R 9AT
+DESCRIPTION:Property\nOrganiser: Property Nexus\nPrice: £35–40\nEnd tim
+ e assumed.\nCheck the listing before going: https://www.meetup.com/london
+ -property-networking-group/events/317380941/
+URL:https://www.meetup.com/london-property-networking-group/events/3173809
+ 41/
+CATEGORIES:Property
+END:VEVENT
+BEGIN:VEVENT
+UID:30e42e0b272b37384c0d@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Architects · Making Good Places: architecture & socio-economic ch
+ ange (time TBC)
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+TRANSP:TRANSPARENT
+LOCATION:London (see listing)
+DESCRIPTION:Architects\nOrganiser: RIBA-linked\nPrice: Check\nAggregator l
+ isting\; time TBC.\nCheck the listing before going: https://allevents.in/
+ london/riba
+URL:https://allevents.in/london/riba
+CATEGORIES:Architects
+END:VEVENT
+BEGIN:VEVENT
+UID:4505f5908d8d303eab4a@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Landlords · Tower Hamlets Landlord Open Day
+DTSTART;TZID=Europe/London:20270120T140000
+DTEND;TZID=Europe/London:20270120T170000
+TRANSP:TRANSPARENT
+LOCATION:Tower Hamlets Town Hall\, 160 Whitechapel Rd\, London E1 1BJ
+DESCRIPTION:Landlords\nOrganiser: LB Tower Hamlets (NRLA + LLAS speaking)\
+ nPrice: Free\nReal landlords in the room. Strong fit for the compliance d
+ esk.\nCheck the listing before going: https://www.eventbrite.co.uk/e/land
+ lord-open-day-tickets-2005074943130
+URL:https://www.eventbrite.co.uk/e/landlord-open-day-tickets-2005074943130
+CATEGORIES:Landlords
+END:VEVENT
+BEGIN:VEVENT
+UID:b70117c26dde7975d693@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Property · Property Lunch: City networking lunch
+DTSTART;TZID=Europe/London:20270120T123000
+DTEND;TZID=Europe/London:20270120T143000
+TRANSP:TRANSPARENT
+LOCATION:The Anthologist\, 58 Gresham St\, London EC2V 7BB
+DESCRIPTION:Property\nOrganiser: Property Lunch\nPrice: £44\nCheck the li
+ sting before going: https://www.eventbrite.co.uk/e/city-property-real-est
+ ate-networking-lunch-january-2027-tickets-1999771702996
+URL:https://www.eventbrite.co.uk/e/city-property-real-estate-networking-lu
+ nch-january-2027-tickets-1999771702996
+CATEGORIES:Property
+END:VEVENT
+BEGIN:VEVENT
+UID:cf3f38c07e240d57cf74@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Architects · Building Centre talk: Timber\, health and wealth
+DTSTART;TZID=Europe/London:20270121T163000
+DTEND;TZID=Europe/London:20270121T173000
+TRANSP:TRANSPARENT
+LOCATION:The Building Centre\, 26 Store St\, London WC1E 7BT
+DESCRIPTION:Architects\nOrganiser: The Building Centre\nPrice: Check\nChec
+ k the listing before going: https://www.buildingcentre.co.uk/whats_on
+URL:https://www.buildingcentre.co.uk/whats_on
+CATEGORIES:Architects
+END:VEVENT
+BEGIN:VEVENT
+UID:bd5c4cca5b8a2bec748a@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Architects · NLA London Model Talk
+DTSTART;TZID=Europe/London:20270122T123000
+DTEND;TZID=Europe/London:20270122T130000
+TRANSP:TRANSPARENT
+LOCATION:The London Centre\, 3 Aldermanbury\, London EC2V 7HH
+DESCRIPTION:Architects\nOrganiser: New London Architecture\nPrice: Free\nC
+ heck the listing before going: https://nla.london/events/the-london-model
+ -talk-5
+URL:https://nla.london/events/the-london-model-talk-5
+CATEGORIES:Architects
+END:VEVENT
+BEGIN:VEVENT
+UID:00bfd53c1d851983fd35@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Landlords · Central London Property Network (time TBC)
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+TRANSP:TRANSPARENT
+LOCATION:The Marble Arch Hotel by Thistle\, Bryanston St\, London W1H 7EH
+DESCRIPTION:Landlords\nOrganiser: Central London Property Network\nPrice: 
+ £27.80\nTime TBC\; landlords\, investors\, service providers.\nCheck the
+  listing before going: https://www.meetup.com/centrallondonpropertynetwor
+ k/
+URL:https://www.meetup.com/centrallondonpropertynetwork/
+CATEGORIES:Landlords
+END:VEVENT
+BEGIN:VEVENT
+UID:1f79781281d48465c447@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Landlords · Landlord Networking London breakfast
+DTSTART;TZID=Europe/London:20270128T080000
+DTEND;TZID=Europe/London:20270128T100000
+TRANSP:TRANSPARENT
+LOCATION:Polo Bar\, 176 Bishopsgate\, London EC2M 4NQ
+DESCRIPTION:Landlords\nOrganiser: London Built Environment\nPrice: £44\nS
+ ame morning as the developers' breakfast at the same venue.\nCheck the li
+ sting before going: https://www.eventbrite.co.uk/e/landlord-networking-lo
+ ndon-january-2027-breakfast-event-tickets-2000011641659
+URL:https://www.eventbrite.co.uk/e/landlord-networking-london-january-2027
+ -breakfast-event-tickets-2000011641659
+CATEGORIES:Landlords
+END:VEVENT
+BEGIN:VEVENT
+UID:1c5ed2519d9dafb484ba@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Business · Business Junction networking evening\, Moorgate
+DTSTART;TZID=Europe/London:20270128T173000
+DTEND;TZID=Europe/London:20270128T203000
+TRANSP:TRANSPARENT
+LOCATION:All Bar One\, 127 Finsbury Pavement\, London EC2A 1NS
+DESCRIPTION:Business\nOrganiser: Business Junction\nPrice: ~£35 + VAT gue
+ st\nCheck the listing before going: https://www.businessjunction.co.uk/ev
+ ents/networking-evening-in-moorgate/
+URL:https://www.businessjunction.co.uk/events/networking-evening-in-moorga
+ te/
+CATEGORIES:Business
+END:VEVENT
+BEGIN:VEVENT
+UID:660912fb4e0f9bd11646@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Architects · Surface Design Show (architects & designers)
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270205
+TRANSP:TRANSPARENT
+LOCATION:Business Design Centre\, 52 Upper St\, London N1 0QH
+DESCRIPTION:Architects\nOrganiser: Surface Design Show (RIBA partner)\nPri
+ ce: Check (usually free for trade)\nArchitects and specifiers all week.\n
+ Check the listing before going: https://specfinish.co.uk/the-surface-desi
+ gn-show-renews-partnership-with-the-royal-institute-of-british-architects
+ -for-sds27/
+URL:https://specfinish.co.uk/the-surface-design-show-renews-partnership-wi
+ th-the-royal-institute-of-british-architects-for-sds27/
+CATEGORIES:Architects
+END:VEVENT
+BEGIN:VEVENT
+UID:18019b510b51d1440cef@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Architects · RIBA AI in Practice Summit
+DTSTART;TZID=Europe/London:20270203T090000
+DTEND;TZID=Europe/London:20270203T180000
+TRANSP:TRANSPARENT
+LOCATION:London (likely Business Design Centre\, check)
+DESCRIPTION:Architects\nOrganiser: RIBA\nPrice: Check\nAI + architects: yo
+ ur two lanes in one room.\nCheck the listing before going: https://www.ri
+ ba.org/whats-on/ai-in-practice-summit-2027/
+URL:https://www.riba.org/whats-on/ai-in-practice-summit-2027/
+CATEGORIES:Architects
+END:VEVENT
+BEGIN:VEVENT
+UID:2516a25e6652e371053c@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Property · Property Lunch: Mayfair
+DTSTART;TZID=Europe/London:20270210T123000
+DTEND;TZID=Europe/London:20270210T143000
+TRANSP:TRANSPARENT
+LOCATION:Jak's\, 43 South Molton St\, London W1K 5RS
+DESCRIPTION:Property\nOrganiser: Property Lunch\nPrice: £44\nCheck the li
+ sting before going: https://www.eventbrite.co.uk/e/mayfair-property-real-
+ estate-networking-lunch-february-2027-tickets-2000390009367
+URL:https://www.eventbrite.co.uk/e/mayfair-property-real-estate-networking
+ -lunch-february-2027-tickets-2000390009367
+CATEGORIES:Property
+END:VEVENT
+BEGIN:VEVENT
+UID:d025bfda815e3c0cffa1@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Business · Business Junction Chinese New Year lunch
+DTSTART;TZID=Europe/London:20270210T123000
+DTEND;TZID=Europe/London:20270210T143000
+TRANSP:TRANSPARENT
+LOCATION:Leong's Legend\, 39 Gerrard St\, London W1D 5QD
+DESCRIPTION:Business\nOrganiser: Business Junction\nPrice: ~£35 + VAT gue
+ st\nCheck the listing before going: https://www.businessjunction.co.uk/ev
+ ents/chinese-new-year-networking-lunch-in-chinatown/
+URL:https://www.businessjunction.co.uk/events/chinese-new-year-networking-
+ lunch-in-chinatown/
+CATEGORIES:Business
+END:VEVENT
+BEGIN:VEVENT
+UID:73d96e1a81014a2afcd8@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Property · Women in Property London netwalk
+DTSTART;TZID=Europe/London:20270217T124500
+DTEND;TZID=Europe/London:20270217T140000
+TRANSP:TRANSPARENT
+LOCATION:London (meeting point on listing)
+DESCRIPTION:Property\nOrganiser: Women in Property (South East)\nPrice: £
+ 15 non-member\nCheck the listing before going: https://www.womeninpropert
+ y.org.uk/branches/south-east/events/ye-feb-27/save-the-date-london-februa
+ ry-netwalk/
+URL:https://www.womeninproperty.org.uk/branches/south-east/events/ye-feb-2
+ 7/save-the-date-london-february-netwalk/
+CATEGORIES:Property
+END:VEVENT
+BEGIN:VEVENT
+UID:318ce5f4365d8714a8b6@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Property · London Built Environment Mayfair breakfast
+DTSTART;TZID=Europe/London:20270218T080000
+DTEND;TZID=Europe/London:20270218T100000
+TRANSP:TRANSPARENT
+LOCATION:Bonds Mayfair\, 11-16 Dering St\, London W1S 1AQ
+DESCRIPTION:Property\nOrganiser: London Built Environment\nPrice: £44\nCh
+ eck the listing before going: https://www.eventbrite.co.uk/e/london-built
+ -environment-february-2027-mayfair-networking-breakfast-tickets-200046992
+ 1386
+URL:https://www.eventbrite.co.uk/e/london-built-environment-february-2027-
+ mayfair-networking-breakfast-tickets-2000469921386
+CATEGORIES:Property
+END:VEVENT
+BEGIN:VEVENT
+UID:b4444854f478d3069b88@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Property · London Built Environment St James's evening
+DTSTART;TZID=Europe/London:20270223T180000
+DTEND;TZID=Europe/London:20270223T203000
+TRANSP:TRANSPARENT
+LOCATION:Davy's at St James's\, Pall Mall\, London SW1Y
+DESCRIPTION:Property\nOrganiser: London Built Environment\nPrice: £44\nCh
+ eck the listing before going: https://www.eventbrite.co.uk/e/london-built
+ -environments-february-property-sector-networking-in-st-james-tickets-200
+ 0697973496
+URL:https://www.eventbrite.co.uk/e/london-built-environments-february-prop
+ erty-sector-networking-in-st-james-tickets-2000697973496
+CATEGORIES:Property
+END:VEVENT
+BEGIN:VEVENT
+UID:b85c4bb8285fa243d257@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Business · Business Junction networking evening\, Leicester Sq
+DTSTART;TZID=Europe/London:20270224T173000
+DTEND;TZID=Europe/London:20270224T203000
+TRANSP:TRANSPARENT
+LOCATION:All Bar One\, 46 Leicester Square\, London WC2H 7LU
+DESCRIPTION:Business\nOrganiser: Business Junction\nPrice: ~£35 + VAT gue
+ st\nCheck the listing before going: https://www.businessjunction.co.uk/ev
+ ents/networking-evening-in-leicester-square/
+URL:https://www.businessjunction.co.uk/events/networking-evening-in-leices
+ ter-square/
+CATEGORIES:Business
+END:VEVENT
+BEGIN:VEVENT
+UID:9cf5e87bdebd234837c7@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Landlords · LLAS virtual landlord conference & training day (time
+  TBC)
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+TRANSP:TRANSPARENT
+LOCATION:Online
+DESCRIPTION:Landlords\nOrganiser: London Landlords Accreditation Scheme\nP
+ rice: £85\nCompliance CPD\; counts toward accreditation.\nCheck the list
+ ing before going: https://www.londonlandlords.org.uk/events/25/llas-atlas
+ -and-partners-virtual-conference-and-training-day/
+URL:https://www.londonlandlords.org.uk/events/25/llas-atlas-and-partners-v
+ irtual-conference-and-training-day/
+CATEGORIES:Landlords
+END:VEVENT
+BEGIN:VEVENT
+UID:68dc5049b0d968d57520@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Property · Property Nexus Pre-MIPIM networking
+DTSTART;TZID=Europe/London:20270302T183000
+DTEND;TZID=Europe/London:20270302T210000
+TRANSP:TRANSPARENT
+LOCATION:Core Bar\, Aldermary House\, 10-15 Queen St\, London EC4N 1TX
+DESCRIPTION:Property\nOrganiser: Property Nexus\nPrice: £40\nCheck the li
+ sting before going: https://www.meetup.com/london-property-networking-gro
+ up/events/317380973/
+URL:https://www.meetup.com/london-property-networking-group/events/3173809
+ 73/
+CATEGORIES:Property
+END:VEVENT
+BEGIN:VEVENT
+UID:0d8472ec2880b574fc49@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Property · Property Lunch: Mayfair
+DTSTART;TZID=Europe/London:20270303T123000
+DTEND;TZID=Europe/London:20270303T143000
+TRANSP:TRANSPARENT
+LOCATION:Bonds Mayfair\, 11-16 Dering St\, London W1S 1AQ
+DESCRIPTION:Property\nOrganiser: Property Lunch\nPrice: £44\nCheck the li
+ sting before going: https://www.eventbrite.co.uk/e/mayfair-property-real-
+ estate-networking-lunch-march-2027-tickets-2001006370921
+URL:https://www.eventbrite.co.uk/e/mayfair-property-real-estate-networking
+ -lunch-march-2027-tickets-2001006370921
+CATEGORIES:Property
+END:VEVENT
+BEGIN:VEVENT
+UID:d485181e639d1d6c0c0c@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Landlords · Property Developer Show London
+DTSTART;TZID=Europe/London:20270310T100000
+DTEND;TZID=Europe/London:20270310T153000
+TRANSP:TRANSPARENT
+LOCATION:The Kia Oval\, London SE11 5SS
+DESCRIPTION:Landlords\nOrganiser: Property Developer Show\nPrice: Free (VI
+ P £25)\nSME developers\, investors\, suppliers.\nCheck the listing befor
+ e going: https://propertydevelopershow.co.uk/london
+URL:https://propertydevelopershow.co.uk/london
+CATEGORIES:Landlords
+END:VEVENT
+BEGIN:VEVENT
+UID:282e1095c45231d3adbd@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Wealth · NextWealth Live 2027 (time TBC)
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+TRANSP:TRANSPARENT
+LOCATION:The Royal Institution\, 21 Albemarle St\, London W1S 4BS
+DESCRIPTION:Wealth\nOrganiser: NextWealth\nPrice: Check\nWealth-management
+  industry room.\nCheck the listing before going: https://www.tickettailor
+ .com/events/nextwealth
+URL:https://www.tickettailor.com/events/nextwealth
+CATEGORIES:Wealth
+END:VEVENT
+BEGIN:VEVENT
+UID:a473d686dcb4dd45ef97@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Landlords · Property Investor Show (ExCeL)
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+LOCATION:ExCeL London\, Royal Victoria Dock\, London E16 1XL
+DESCRIPTION:Landlords\nOrganiser: Property Investor Show\nPrice: Free to r
+ egister\n10:00–16:00 each day. On your doorstep.\nCheck the listing bef
+ ore going: https://www.propertyinvestor.co.uk/
+URL:https://www.propertyinvestor.co.uk/
+CATEGORIES:Landlords
+END:VEVENT
+BEGIN:VEVENT
+UID:50817ce3c3f6289e606d@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Wealth · Global Property Expo UK (time TBC)
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+TRANSP:TRANSPARENT
+LOCATION:Leonardo Royal Hotel Tower Bridge\, 45 Prescot St\, London E1 8GP
+DESCRIPTION:Wealth\nOrganiser: Global Property Expo\nPrice: Free visitor p
+ ass\nOverseas investors\; confirm date.\nCheck the listing before going: 
+ https://www.globalpropertyexpo.co.uk/
+URL:https://www.globalpropertyexpo.co.uk/
+CATEGORIES:Wealth
+END:VEVENT
+BEGIN:VEVENT
+UID:55fca4b7b3377383ceca@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Black business · Black On The Square (Mayor of London) (time TBC)
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+TRANSP:TRANSPARENT
+LOCATION:Trafalgar Square\, London WC2N 5DN
+DESCRIPTION:Black business\nOrganiser: Greater London Authority\nPrice: Fr
+ ee\nBlack-owned businesses\, workshops.\nCheck the listing before going: 
+ https://www.london.gov.uk/events/black-square-2027
+URL:https://www.london.gov.uk/events/black-square-2027
+CATEGORIES:Black business
+END:VEVENT
+BEGIN:VEVENT
+UID:901e74a03ffbe3079632@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Black business · UK Black Business Week
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271017
+TRANSP:TRANSPARENT
+LOCATION:London (venues per event)
+DESCRIPTION:Black business\nOrganiser: Black Business Experience\nPrice: C
+ heck\n21 events across the week\; confirm 2027 dates.\nCheck the listing 
+ before going: https://www.blackbusinessexperience.com/uk-black-business-w
+ eek
+URL:https://www.blackbusinessexperience.com/uk-black-business-week
+CATEGORIES:Black business
+END:VEVENT
+BEGIN:VEVENT
+UID:ea1bafd009b17d7b0563@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Speaking · Stratford London Toastmasters
+DTSTART;TZID=Europe/London:20261221T183000
+DTEND;TZID=Europe/London:20261221T203000
+TRANSP:TRANSPARENT
+RRULE:FREQ=MONTHLY;BYDAY=1MO,3MO;UNTIL=20270630T235959Z
+LOCATION:Stratford Advice Arcade\, 107-109 The Grove\, London E15 1HP
+DESCRIPTION:Speaking\nOrganiser: Toastmasters International\nPrice: Guests
+  free\n1st & 3rd Monday. Online attendance allowed. End time assumed.\nCh
+ eck the listing before going: https://toastmasters.org/Find-a-Club/041374
+ 57-04137457
+URL:https://toastmasters.org/Find-a-Club/04137457-04137457
+CATEGORIES:Speaking
+END:VEVENT
+BEGIN:VEVENT
+UID:1b1cf57e65702de1ae31@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Speaking · Barking Toastmasters
+DTSTART;TZID=Europe/London:20261219T100000
+DTEND;TZID=Europe/London:20261219T120000
+TRANSP:TRANSPARENT
+RRULE:FREQ=MONTHLY;BYDAY=1SA,3SA,5SA;UNTIL=20270630T235959Z
+LOCATION:Barking (venue on club page)
+DESCRIPTION:Speaking\nOrganiser: Toastmasters International\nPrice: Guests
+  free\nBackup if Monday shifts clash.\nCheck the listing before going: ht
+ tps://www.toastmasters.org/Find-a-Club/06113540
+URL:https://www.toastmasters.org/Find-a-Club/06113540
+CATEGORIES:Speaking
+END:VEVENT
+BEGIN:VEVENT
+UID:bd8c94d2e68d17fe2254@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Trades · BNI Business Opportunity breakfast (Plexal)
+DTSTART;TZID=Europe/London:20261210T071500
+DTEND;TZID=Europe/London:20261210T093000
+TRANSP:TRANSPARENT
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270630T235959Z
+LOCATION:Plexal\, Here East\, Queen Elizabeth Olympic Park\, London E20 3B
+ S
+DESCRIPTION:Trades\nOrganiser: BNI\nPrice: Visitors usually free first tim
+ e\nTrades and local firms. Visit once as a guest. Confirm still weekly be
+ fore going.\nCheck the listing before going: https://www.eventbrite.co.uk
+ /e/bni-business-opportunity-connect-collaborate-grow-tickets-165248744743
+ 9
+URL:https://www.eventbrite.co.uk/e/bni-business-opportunity-connect-collab
+ orate-grow-tickets-1652487447439
+CATEGORIES:Trades
+END:VEVENT
+BEGIN:VEVENT
+UID:a4ca159546204ac53e0c@restwold-rooms
+DTSTAMP:20261210T085753Z
+SUMMARY:Landlords · pin Blackfriars (property investors network)
+DTSTART;TZID=Europe/London:20270126T184500
+DTEND;TZID=Europe/London:20270126T210000
+TRANSP:TRANSPARENT
+RRULE:FREQ=MONTHLY;BYDAY=4TU;UNTIL=20270630T235959Z
+LOCATION:Doggett's Coat & Badge\, 1 Blackfriars Bridge\, London SE1 9UD
+DESCRIPTION:Landlords\nOrganiser: pin\, host Rupen Patel\nPrice: £25–30
+ \n4th Tuesday monthly.\nCheck the listing before going: https://pin.co.uk
+ /meetings/blackfriars/
+URL:https://pin.co.uk/meetings/blackfriars/
+CATEGORIES:Landlords
+END:VEVENT
+END:VCALENDAR
